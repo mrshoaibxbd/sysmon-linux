@@ -1,0 +1,6 @@
+# Ignore compiled binary
+sysmon
+
+# Ignore packaging staging directories and deb files
+sysmon_1.3.3_amd64/
+*.deb
